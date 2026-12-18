@@ -1133,3 +1133,10 @@ img.project-screenshot {
         gap: 10px;
     }
 }
+
+/* Role line under the home page tagline */
+.role-line {
+    margin-top: 8px;
+    font-size: 1rem;
+    opacity: 0.85;
+}
