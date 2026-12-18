@@ -1,4 +1,3 @@
-
 /* ========================================
    MANSI SANGANI - IT PORTFOLIO
    SAGE GREEN THEME
@@ -134,7 +133,7 @@ nav a:hover {
     margin-bottom: 18px;
 }
 
-.hero-content > p {
+.hero-content>p {
     max-width: 550px;
     color: var(--muted);
     font-size: 16px;
@@ -226,7 +225,7 @@ nav a:hover {
     align-items: start;
 }
 
-.about > div:last-child > p {
+.about>div:last-child>p {
     color: var(--muted);
     margin-bottom: 18px;
     font-size: 15px;
@@ -241,7 +240,7 @@ nav a:hover {
     margin-top: 35px;
 }
 
-.stats > div {
+.stats>div {
     background: var(--sage-light);
     padding: 20px 12px;
     border-radius: 10px;
@@ -288,7 +287,7 @@ nav a:hover {
     box-shadow: 0 12px 30px rgba(64, 93, 72, 0.10);
 }
 
-.project-card > span {
+.project-card>span {
     display: inline-block;
     color: var(--sage-dark);
     background: var(--sage-light);
@@ -307,7 +306,7 @@ nav a:hover {
     margin-bottom: 12px;
 }
 
-.project-card > p {
+.project-card>p {
     color: var(--muted);
     font-size: 14px;
     margin-bottom: 18px;
@@ -620,7 +619,7 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-.contact-box > p:not(.eyebrow) {
+.contact-box>p:not(.eyebrow) {
     color: var(--muted);
     font-size: 15px;
 }
@@ -830,3 +829,147 @@ footer p {
         width: 100%;
     }
 }
+.project-screenshot {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.project-details {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 25px;
+}
+
+.project-details h1 {
+    margin: 20px 0;
+}
+
+.project-details h2 {
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+.project-details p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* CHRYSALIS PROJECT DETAILS PAGE */
+
+body:has(.project-details) {
+    background: linear-gradient(135deg, #edf3e9, #dce8d7);
+    min-height: 100vh;
+}
+
+.chrysalis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid #d5e1d0;
+}
+
+.chrysalis-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #344b38;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.logo-symbol {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #526d50;
+    color: white;
+    font-size: 23px;
+}
+
+.back-link {
+    color: #526d50;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.project-details {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(52, 75, 56, 0.10);
+}
+
+@media (max-width: 600px) {
+    .chrysalis-header {
+        padding: 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .chrysalis-logo {
+        font-size: 15px;
+    }
+}
+
+
+/* B THE CAUSE LOGO */
+
+.b-cause-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.b-cause-icon {
+    background: #526d50;
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.b-cause-name {
+    color: #344b38;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* CHRYSALIS PROJECT PARTNER BRANDING */
+
+.project-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.project-partner-logo {
+    display: inline-block;
+    background: #526d50;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
