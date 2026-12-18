@@ -973,3 +973,15 @@ body:has(.project-details) {
     letter-spacing: 1.5px;
 }
 
+
+/* Resize images on Chrysalis project page */
+.project-screenshot {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
