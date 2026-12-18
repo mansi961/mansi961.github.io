@@ -1000,3 +1000,15 @@ img.project-screenshot {
     margin: 20px auto;
 }
 
+
+/* Final image size for Chrysalis project page */
+.project-details img.project-screenshot {
+    width: 220px !important;
+    max-width: 220px !important;
+    height: 180px !important;
+    max-height: 180px !important;
+    object-fit: contain !important;
+    display: block;
+    margin: 20px auto;
+}
+
