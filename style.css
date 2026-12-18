@@ -985,3 +985,18 @@ body:has(.project-details) {
     object-fit: contain;
 }
 
+
+/* Smaller Chrysalis images */
+.chrysalis-header img,
+.project-screenshot,
+.project-gallery img,
+img.project-screenshot {
+    width: 100%;
+    max-width: 300px !important;
+    max-height: 250px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+}
+
