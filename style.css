@@ -1106,8 +1106,7 @@ img.project-screenshot {
     }
 }
 
-
-/* Two Chrysalis application screenshots side by side */
+/* Chrysalis application screenshots: two side by side at every width */
 .application-gallery {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -1115,45 +1114,15 @@ img.project-screenshot {
     width: 100%;
     max-width: 900px;
     margin: 25px auto;
-    align-items: center;
-}
-
-.application-gallery img.project-screenshot {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: 260px !important;
-    max-height: 260px !important;
-    object-fit: contain !important;
-    margin: 0 !important;
-}
-
-@media (max-width: 600px) {
-    .application-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 10px;
-    }
-
-    .application-gallery img.project-screenshot {
-        height: 160px !important;
-    }
-}
-
-/* Chrysalis application screenshots side by side */
-.application-gallery {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 30px;
-    width: 100%;
-    max-width: 800px;
-    margin: 25px auto;
     justify-items: center;
     align-items: start;
 }
 
 .application-gallery img {
     width: 100% !important;
-    max-width: 360px !important;
+    max-width: 420px !important;
     height: auto !important;
+    max-height: none !important;
     object-fit: contain !important;
     display: block;
     margin: 0 auto !important;
@@ -1161,6 +1130,6 @@ img.project-screenshot {
 
 @media (max-width: 600px) {
     .application-gallery {
-        grid-template-columns: 1fr !important;
+        gap: 10px;
     }
 }
