@@ -1140,3 +1140,22 @@ img.project-screenshot {
     font-size: 1rem;
     opacity: 0.85;
 }
+
+/* Logo image in the header */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 44px;
+    width: auto;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .logo-img {
+        height: 36px;
+    }
+}
