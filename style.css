@@ -1138,21 +1138,29 @@ img.project-screenshot {
     }
 }
 
-/* Chrysalis application screenshots stacked and centered */
+/* Chrysalis application screenshots side by side */
 .application-gallery {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    gap: 40px;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 30px;
     width: 100%;
+    max-width: 800px;
     margin: 25px auto;
+    justify-items: center;
+    align-items: start;
 }
 
 .application-gallery img {
     width: 100% !important;
-    max-width: 320px !important;
+    max-width: 360px !important;
     height: auto !important;
     object-fit: contain !important;
     display: block;
     margin: 0 auto !important;
+}
+
+@media (max-width: 600px) {
+    .application-gallery {
+        grid-template-columns: 1fr !important;
+    }
 }
