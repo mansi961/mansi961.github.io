@@ -1012,3 +1012,129 @@ img.project-screenshot {
     margin: 20px auto;
 }
 
+
+/* Chrysalis team presentation gallery */
+.presentation-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px auto;
+    max-width: 850px;
+}
+
+.presentation-gallery img.project-screenshot {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 260px !important;
+    max-height: 260px !important;
+    object-fit: cover !important;
+    border-radius: 12px;
+    margin: 0 !important;
+}
+
+@media (max-width: 600px) {
+    .presentation-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Chrysalis team presentation gallery */
+.presentation-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px auto;
+    max-width: 850px;
+}
+
+.presentation-gallery img.project-screenshot {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 260px !important;
+    max-height: 260px !important;
+    object-fit: contain !important;
+    border-radius: 12px;
+    margin: 0 !important;
+}
+
+@media (max-width: 600px) {
+    .presentation-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Center the fifth presentation photo */
+.presentation-gallery img.project-screenshot:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 50% !important;
+    max-width: 400px !important;
+}
+
+@media (max-width: 600px) {
+    .presentation-gallery img.project-screenshot:last-child {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+
+/* Chrysalis application screenshots - one row */
+.project-details > .presentation-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 25px auto;
+    align-items: center;
+}
+
+.project-details > .presentation-gallery img.project-screenshot {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 260px !important;
+    max-height: 260px !important;
+    object-fit: contain !important;
+    margin: 0 !important;
+}
+
+@media (max-width: 600px) {
+    .project-details > .presentation-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Two Chrysalis application screenshots side by side */
+.application-gallery {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+    align-items: center;
+}
+
+.application-gallery img.project-screenshot {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 260px !important;
+    max-height: 260px !important;
+    object-fit: contain !important;
+    margin: 0 !important;
+}
+
+@media (max-width: 600px) {
+    .application-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px;
+    }
+
+    .application-gallery img.project-screenshot {
+        height: 160px !important;
+    }
+}
+
